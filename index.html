@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jayanth R | Freelance Developer & Analyst</title>
+    <meta name="description"
+        content="Portfolio of Jayanth R - Expert in Web Development, App Development, and Data Analysis. Turning data into decisions and ideas into reality.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Jayanth<span class="highlight">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Work</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="btn-primary">Hire Me</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <canvas id="hero-canvas"></canvas>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="tagline">Freelance Developer & Analyst</span>
+                <h1>Turning Data into Decisions & <br> <span class="text-gradient">Ideas into Reality</span></h1>
+                <p>I specialize in building tailored Web & Mobile applications and deriving actionable insights from
+                    complex data.</p>
+                <div class="hero-btns">
+                    <a href="#services" class="btn-primary">My Services</a>
+                    <a href="#portfolio" class="btn-secondary">View Projects</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract geometric animation can go here or via CSS -->
+                <div class="abstract-shape"></div>
+            </div>
+        </div>
+    </header>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>What I Do</h2>
+                <p>Comprehensive digital solutions for your business needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-code"></i></div>
+                    <h3>Web Development</h3>
+                    <p>Modern, responsive, and high-performance websites tailored to your brand. From landing pages to
+                        complex web apps.</p>
+                    <ul class="service-list">
+                        <li>Custom Website Design</li>
+                        <li>E-commerce Solutions</li>
+                        <li>Performance Optimization</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <h3>App Development</h3>
+                    <p>Native and cross-platform mobile applications that provide seamless user experiences on iOS and
+                        Android.</p>
+                    <ul class="service-list">
+                        <li>iOS & Android Apps</li>
+                        <li>UI/UX Design</li>
+                        <li>App Maintenance</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="icon-box"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3>Data Analysis</h3>
+                    <p>Transforming raw data into meaningful reports and dashboards to help you make informed strategic
+                        decisions.</p>
+                    <ul class="service-list">
+                        <li>Business Intelligence Reports</li>
+                        <li>Predictive Analytics</li>
+                        <li>Data Visualization (Tableau/PowerBI)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Work</h2>
+                <p>A selection of projects demonstrating my expertise.</p>
+            </div>
+            <div class="portfolio-grid">
+
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(45deg, #FF416C, #FF4B2B);">
+                        <i class="fa-regular fa-file-pdf project-icon"></i>
+                    </div>
+                    <div class="project-info">
+                        <span class="category">AI Development</span>
+                        <h3>Chat-With-PDF</h3>
+                        <p>Intelligent document-querying app using Gemini 2.0, LangChain, and Streamlit.</p>
+                        <a href="https://github.com/Jayanth280203/chat-with-pdf.git" target="_blank"
+                            class="btn-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(45deg, #11998e, #38ef7d);">
+                        <i class="fa-solid fa-users-slash project-icon"></i>
+                    </div>
+                    <div class="project-info">
+                        <span class="category">Machine Learning</span>
+                        <h3>Customer Churn Prediction</h3>
+                        <p>End-to-end ML pipeline to identify high-risk customers and reduce churn.</p>
+                        <a href="https://github.com/Jayanth280203/Customer_Churn_Analysis_Prediction.git"
+                            target="_blank" class="btn-link">View Project <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="more-projects">
+                <p>And more web & app projects in the pipeline...</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-text">
+                <h2>About Me</h2>
+                <p>I'm <strong>Jayanth</strong>, a passionate freelancer based in Thanjavur, India. With a
+                    <strong>Master of Data Science</strong> and a background in Mathematics, I bring a unique analytical
+                    perspective to software development. I have expertise in handling AI tools to create models in
+                    just a few steps.
+                </p>
+                <div class="skills-wrapper">
+                    <div class="skill-tag">Web Development</div>
+                    <div class="skill-tag">App Development</div>
+                    <div class="skill-tag">Python & SQL</div>
+                    <div class="skill-tag">Data Visualization</div>
+                    <div class="skill-tag">Machine Learning</div>
+                    <div class="skill-tag">Prompt Engineering</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>Ready to start your project? Let's talk.</p>
+            </div>
+            <div class="contact-content">
+                <a href="mailto:jayanthr239@gmail.com" class="contact-card">
+                    <i class="fa-solid fa-envelope"></i>
+                    <h3>Email</h3>
+                    <p>jayanthr239@gmail.com</p>
+                </a>
+                <a href="tel:+918525092729" class="contact-card">
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>Phone</h3>
+                    <p>+91 8525092729</p>
+                </a>
+                <a href="https://www.linkedin.com/in/jayanthrajan" target="_blank" class="contact-card">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <h3>Social</h3>
+                    <p>LinkedIn Profile</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2025 Jayanth R. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
