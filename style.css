@@ -615,6 +615,19 @@ ul {
     -webkit-text-fill-color: transparent;
 }
 
+.contact-card:nth-child(4):hover {
+    /* Instagram */
+    border-color: #E1306C;
+    box-shadow: 0 5px 20px rgba(225, 48, 108, 0.15);
+}
+
+.contact-card:nth-child(4):hover i {
+    background: linear-gradient(135deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
 .contact-card h3 {
     margin-bottom: 0.5rem;
 }
